@@ -17,9 +17,6 @@ export const metadata: Metadata = {
   verification: {
     google: 'googlee89522a79f5eb2c7',
   },
-  alternates: {
-    canonical: '/',
-  },
   openGraph: {
     type: 'website',
     locale: 'en_IN',
@@ -28,26 +25,6 @@ export const metadata: Metadata = {
     description: "Discover legal guides, law tutorials, and software architecture by Aqsa Zam Zam Mirza Johar Baig.",
     images: [{ url: '/file.svg', alt: 'Aqsa Zam Zam Mirza Johar Baig logo' }],
   },
-  keywords: [
-    'AQSA ZAM ZAM MIRZA JOHAR BAIG',
-    'Aqsa Zam Zam Mirza Johar Baig',
-    'aqsa zam zam mirza johar baig',
-    'AQSA ZAM ZAM MIRZA',
-    'Aqsa Zam Zam Mirza',
-    'aqsa zam zam mirza',
-    'AQSA MIRZA',
-    'Aqsa Mirza',
-    'aqsa mirza',
-    'Law For Beginners',
-    'AqsA Mirza Developer',
-    'AqsA Johar Baig portfolio',
-    'AqsA Zam Zam Mirza projects',
-    'Software Developer Pune',
-    'Y.C. College CS student',
-    'Y.C College',
-    'Yashwantrao College CS student',
-    'AI ML Specialist'
-  ],
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

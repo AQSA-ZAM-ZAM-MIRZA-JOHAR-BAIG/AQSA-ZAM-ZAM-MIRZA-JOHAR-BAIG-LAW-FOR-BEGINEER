@@ -29,9 +29,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
+  const canonical = `/learn/${lesson.category}/${lesson.slug}`;
+
   return {
     title: `${lesson.title} | Law for Beginners`,
     description: lesson.description,
+    alternates: { canonical },
+    openGraph: { title: lesson.title, description: lesson.description, url: canonical },
   };
 }
 

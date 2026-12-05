@@ -1,6 +1,14 @@
+import type { Metadata } from "next";
 import { getAllLessons } from "@/lib/markdown";
 import Link from "next/link";
 import { Book, Shield, Gavel } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Law Topics",
+  description: "Browse introductory lessons on basic legal concepts, rights and criminal law.",
+  alternates: { canonical: "/topics" },
+  openGraph: { title: "Law Topics", description: "Browse introductory lessons on basic legal concepts, rights and criminal law.", url: "/topics" },
+};
 
 const getCategoryIcon = (category: string) => {
   switch (category) {

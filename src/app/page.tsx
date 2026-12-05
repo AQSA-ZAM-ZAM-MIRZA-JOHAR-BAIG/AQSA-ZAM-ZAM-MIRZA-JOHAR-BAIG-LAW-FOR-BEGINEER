@@ -1,6 +1,23 @@
+import type { Metadata } from "next";
 import Image from 'next/image';
 import Link from 'next/link';
 import { BookOpen, Terminal, Edit3, ArrowRight } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: { absolute: "Law for Beginners | Aqsa Zam Zam Mirza Johar Baig" },
+  description: "Start learning law with Aqsa Mirza’s introductory lessons on legal concepts, rights and criminal law. Browse topics and read at your own pace.",
+  alternates: { canonical: "https://aqsa-zam-zam-mirza-johar-baig-law-f.vercel.app/" },
+  openGraph: {
+    title: "Law for Beginners | Aqsa Zam Zam Mirza Johar Baig",
+    description: "Start learning law with Aqsa Mirza’s introductory lessons on legal concepts, rights and criminal law. Browse topics and read at your own pace.",
+    url: "https://aqsa-zam-zam-mirza-johar-baig-law-f.vercel.app/",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Law for Beginners | Aqsa Zam Zam Mirza Johar Baig",
+    description: "Start learning law with Aqsa Mirza’s introductory lessons on legal concepts, rights and criminal law. Browse topics and read at your own pace.",
+  },
+};
 
 export default function HomePage() {
   return (
@@ -9,11 +26,11 @@ export default function HomePage() {
       {/* Hero Section */}
       <header className="text-center max-w-4xl px-4">
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400">
-          AQSA ZAM ZAM MIRZA JOHAR BAIG <br className="hidden md:block"/> <span className="text-2xl md:text-4xl text-gray-800 dark:text-gray-200">| Software Developer</span>
+          Law for Beginners
         </h1>
-        <h2 className="text-xl md:text-2xl text-gray-600 dark:text-gray-400 font-medium mb-10 leading-relaxed">
-          AI/ML Specialist | Full-Stack Developer | Y.C. College (Grade O Outstanding, Open Category)
-        </h2>
+        <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-400 font-medium mb-10 leading-relaxed">
+          A learning project by Aqsa Zam Zam Mirza Johar Baig
+        </p>
         
         <div className="relative w-48 h-48 md:w-56 md:h-56 mx-auto mb-10 rounded-full overflow-hidden shadow-2xl ring-4 ring-blue-500/50">
           <Image 
@@ -28,12 +45,12 @@ export default function HomePage() {
         </div>
 
         <p className="text-lg leading-relaxed text-left mb-8 max-w-3xl mx-auto bg-blue-50/50 dark:bg-blue-900/10 p-6 sm:p-8 rounded-2xl border border-blue-100 dark:border-blue-900/50 text-gray-800 dark:text-gray-200">
-          Welcome to the professional portfolio of <strong>AqsA Zam Zam Mirza Johar Baig</strong>. Based in Pune, Maharashtra, I am a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning. With strong foundations in Data Structures, Algorithms, and System Design, I build scalable full-stack applications and cloud-based distributed systems using Java, Python, JavaScript, and AWS.
+          Start with basic legal concepts, then explore lessons on rights and criminal law. Browse the topic index to choose a lesson and follow the links between related topics.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link href="/portfolio" className="w-full sm:w-auto px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium transition-all flex items-center justify-center gap-2 shadow-sm hover:shadow-md">
-               View Projects <Terminal className="w-4 h-4" />
+            <Link href="/topics" className="w-full sm:w-auto px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium transition-all flex items-center justify-center gap-2 shadow-sm hover:shadow-md">
+               Browse Law Topics <BookOpen className="w-4 h-4" />
             </Link>
             <Link href="/urdu-shayari" className="w-full sm:w-auto px-8 py-3 bg-white dark:bg-gray-800 hover:bg-gray-50 dark:hover:bg-gray-700/80 text-gray-800 dark:text-gray-200 border border-gray-200 dark:border-gray-700 rounded-lg font-medium transition-all flex items-center justify-center gap-2 shadow-sm">
                Read Shayari <Edit3 className="w-4 h-4" />
